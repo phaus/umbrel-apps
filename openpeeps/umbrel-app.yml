@@ -37,7 +37,6 @@ support: support@openpeeps.org
 port: 8099
 gallery:
   - 1.jpg
-  - 2.jpg
 path: ""
 defaultUsername: ""
 defaultPassword: ""
